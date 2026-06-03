@@ -1,0 +1,6 @@
+{
+  "name": "Children Satellite & RF Tracker",
+  "description": "An interactive parental dashboard simulating an offline-first satellite and sub-GHz radio frequency tracking network, featuring dual RF/GPS map visualizers, discrete tracker designs, battery metrics, signal strength estimators, and offline alert configuration tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
